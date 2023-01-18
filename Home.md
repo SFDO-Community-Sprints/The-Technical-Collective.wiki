@@ -25,6 +25,7 @@ Pei Mun Lim          | Contributor   | https://github.com/
 Vidhya Nagendran     | Contributor   | https://github.com/
 Pooja Pattanaik      | Contributor   | https://github.com/
 
+![Working Hard](https://github.com/SFDO-Community-Sprints/UK-Admin-Match/blob/main/2023-01%20Working%20Hard.jpg?raw=true)
 
 ## Next Steps 
 Run a limited case study with a small number of charities and inexperienced admins to gather feedback.
