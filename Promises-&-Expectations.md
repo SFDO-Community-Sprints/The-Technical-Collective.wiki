@@ -27,7 +27,7 @@ In aid of this, we promise to utilise our collective skills and experience to
 * Be clear about the hours and timings that we can commit to the programme
 * Be honest if we are no longer able to volunteer due to personal or professional circumstances.
 
-
+***
 # Charity & Junior Admin (paid/vol)
 
 ## Charity
@@ -66,7 +66,7 @@ I promise to
 * Have a growth mindset and be fully open to feedback so that i can grow and learn
 * Document my processes so that I am able to handover easily to my replacement
 
-
+***
 # Technical Collective Coach & Junior Admin
 
 ## Technical Coach
@@ -80,7 +80,6 @@ To this end, we promise to
 * Provide detailed feedback in a way that is constructive and sensitive so that the junior admin can grow 
 * Support the junior admin when they have questions or doubts that need clarifying.
 * Provide junior admin by writing LinkedIn testimonials, personal written testimonials, recommendations and referrals.
-
 
 ## Junior Admin
 I understand that the TCC is also a volunteer who might be really busy with their day jobs and their lives, and I am deeply appreciative of their guidance and advice to help me upskill and learn.
