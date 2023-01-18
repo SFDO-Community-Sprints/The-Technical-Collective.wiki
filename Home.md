@@ -11,6 +11,8 @@ Came up with the idea of a "Technical Collective" as the difference
 
 Once the idea was born, we considered the 'Psychological Contract - Promises & Expectations' between the three identified parties: the charity, the inexperienced (volunteer) admin, and the experienced technical collective. We also considered the Who-What-Why for each persona.
 
+https://docs.google.com/document/d/1UNiRbkvhOL2bPm4SadEsSSZZHYL1ME1b7YLfK8rF3HQ/edit#
+
 ## Contributors
 
 Full Name            | Team Role     | Github Username                                    | Working Group? 
@@ -34,4 +36,5 @@ Run a limited case study with a small number of charities and inexperienced admi
 - Regroup and review
 
 ***
+
 
