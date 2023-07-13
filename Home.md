@@ -1,6 +1,6 @@
 # The Technical Collective
 
-The goal of our project is to find a way to support junior Salesforce administrators in their efforts to gain essential, hands-on work experience by volunteering with a non-profit organisation, all while being supervised by a supportive team of experience Salesforce professionals. 
+Local program to upskill inexperienced admins to help Charities make the most of their Salesforce platform with the added support of a group of experienced Salesforce professionals.
 
 ## The groups involved: 
 
@@ -9,3 +9,10 @@ The goal of our project is to find a way to support junior Salesforce administra
 **Junior Administrators:** Junior Salesforce admins will be individuals who have already upskilled in Salesforce by earning the Salesforce Administrator certification, but are seeking work experience to add to their CV. 
 
 **Technical Experts:** The team of technical experts are seasoned Salesforce professionals coming with at least 5 years of experience in the Salesforce ecosystem. They include Salesforce MVPs, Champions and volunteers. 
+
+## Our vision:
+
+A route for inexperienced admins to gain real life experience, supported by experienced Salesforce professionals
+An opportunity for experienced Salesforce professionals to give back and support non-profits and inexperienced admins
+Help charities make the most of their Salesforce platform while limiting possible technical debt
+Reduce the technical skills gap
