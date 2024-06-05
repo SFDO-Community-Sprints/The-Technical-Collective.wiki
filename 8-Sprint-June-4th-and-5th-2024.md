@@ -37,6 +37,10 @@ New Salesforce professional: Process flow for the new admin onboarding process w
 Charity onboarding checklist: Took the old list and kick-off deck to make a list of milestones.
 To do : Onboarding checklist for the technical experts
 
+[Website text link](https://docs.google.com/document/d/1vNWVkkJptArzOJFkMyeSn0G_preZZiwlN60S5Afysko/edit#heading=h.bzwj7uyudipd)
+
+
+
 
 
 
