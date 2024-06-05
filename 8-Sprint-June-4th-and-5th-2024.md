@@ -14,6 +14,9 @@ Melissa Shepard [mshepard@lizztech.com](mailto:mshepard@lizztech.com)
 Adenike Adegboyega [zadeadegboyega@gmail.com](mailto:zadeadegboyega@gmail.com)
 Maurice Kollewe [kollewe@gmail.com](mailto:kollewe@gmail.com)
 
+[Googlesheet link](https://docs.google.com/document/d/1iXSIMTCWXYnLCY-q7UJdHjpPv_ChyKN5TGB_Ug1d0K0/edit)
+
+
 
 What we want to achieve today and tomorrow
 
@@ -23,6 +26,20 @@ Marketing: social handles. Logo  (Cori to provide Logo)
 KPIs, how do we measure impact -Kacper, Lukasz, Paulina, Justyna, Sameekshya
 Business Analysis guidance - Tracy, Pei,
 Coach/Mentor Onboarding: Kumar, Darshani
+
+
+End of Day 1 notes: 
+Website: We created most of the website and will need proofreading tomorrow. 
+Marketing: Cori created a logo & social channels tomorrow. 
+KPIs: Created surveys for feedback at the end of project with qualitative feedback. Tomorrow will create the surveys & get feedback from the various roles. 
+Onboarding: Split into two teams. 
+New Salesforce professional: Process flow for the new admin onboarding process with resources, project onboarding, project milestones
+Charity onboarding checklist: Took the old list and kick-off deck to make a list of milestones.
+To do : Onboarding checklist for the technical experts
+
+
+
+
 
 
 
