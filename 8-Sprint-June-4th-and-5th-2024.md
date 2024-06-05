@@ -15,3 +15,14 @@ Adenike Adegboyega [zadeadegboyega@gmail.com](mailto:zadeadegboyega@gmail.com)
 Maurice Kollewe [kollewe@gmail.com](mailto:kollewe@gmail.com)
 
 
+What we want to achieve today and tomorrow
+
+Site to signpost people to. Text for the site (we need to include forms on the site/page) : navigation - content- forms- personas - who is who Nathaniel, Vicki
+Resources: review, tweak and reusable ???
+Marketing: social handles. Logo  (Cori to provide Logo)
+KPIs, how do we measure impact -Kacper, Lukasz, Paulina, Justyna, Sameekshya
+Business Analysis guidance - Tracy, Pei,
+Coach/Mentor Onboarding: Kumar, Darshani
+
+
+
