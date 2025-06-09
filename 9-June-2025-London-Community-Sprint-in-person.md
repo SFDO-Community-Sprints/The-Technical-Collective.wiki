@@ -1,4 +1,7 @@
 [What did we do today](https://docs.google.com/document/d/1tYSkWd2nuCPRc8FzvZjnkIoK5kCO0X8Aeu1nQF-LRTU/edit?tab=t.0)
+
+
+
 Website:
 * Created the structure for the website 
 * Reviewed and migrated content created last year
