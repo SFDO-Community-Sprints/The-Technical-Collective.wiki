@@ -1,5 +1,4 @@
-**This is what we achieved on the day**
-
+[What did we do today](https://docs.google.com/document/d/1tYSkWd2nuCPRc8FzvZjnkIoK5kCO0X8Aeu1nQF-LRTU/edit?tab=t.0)
 Website:
 * Created the structure for the website 
 * Reviewed and migrated content created last year
@@ -10,14 +9,49 @@ Website:
 
 
 Onboarding:
-Used real-life experience from current JSPs to improve onboarding processes
-Completed high-level process map for onboarding for JSPs (Junior Salesforce Professionals), Technical Coaches (TCs) and Non-Profits
-Flow Automation: email notification on creation of new project to all TC contacts with status AVAILABLE or ASSIGNED (passed QA on sandbox)
-Email acknowledgement template for JSP with updated Trailhead resources
-Email templates for Non Profits on form submission and when project match is found
-Created project summary template that can be used by JSPs at offboarding to feature on their linkedin profile
-Offboarding questions for JSPs
+* Used real-life experience from current JSPs to improve onboarding processes
+* Completed high-level process map for onboarding for JSPs (Junior Salesforce Professionals), Technical Coaches (TCs) and Non-Profits
+* Flow Automation: email notification on creation of new project to all TC contacts with status AVAILABLE or ASSIGNED (passed QA on sandbox)
+* Email acknowledgement template for JSP with updated Trailhead resources
+* Email templates for Non Profits on form submission and when project match is found
+* Created project summary template that can be used by JSPs at offboarding to feature on their linkedin profile
+* Offboarding questions for JSPs
 
+Videos:
+* Team planned and wrote script
+* recorded 134 (!!!!) short videos based on script
+
+
+Form:
+* Installed PDF Butler and Form Butler in orgs (details below) 
+* Set up Lead Process
+* Created fields on Lead to populate with the forms
+* Started configuring sign up form 
+
+Project data:
+Updated within project management app
+
+
+
+KPIs & reports:
+
+* Demand KPIs
+No. admin applicants (in last 12 months and all time)
+No. tech. expert applicants (in last 12 months and all time)
+No. charity applicants (in last 12 months and all time)
+Admin expertise currently available (breakdown by cert)
+* Project Delivery KPIs
+Estimated hours delivered and estimated value (in last 12 months and all time)
+Number of current projects by status
+Duration of in progress and completed proj1. ects (in last 12 months and all time)
+Number of individuals involved in projects (in last 12 months and all time)
+  * Benefit and Outcome KPIs
+No. charities benefitting (in last 12 months and all time)
+Estimated number of hours of work per admin as captured in feedback form (in last 12 months and all time)
+Additional admin, charity and tech. expert KPIs in line with feedback forms
+
+* Created reports and draft dashboard for initial set of KPIs which can measured with current data model (those marked with a * above)
+* Captured requirements for process and data model improvements: Lead capture and conversion, Project data model
 
 
 
